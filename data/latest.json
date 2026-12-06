@@ -1,10 +1,10 @@
 {
-  "episode": 1040,
-  "rss_pub_date": "2026-11-28T17:22:17+00:00",
-  "scheduled_utc": "2026-11-28T20:00:00+00:00",
+  "episode": 1041,
+  "rss_pub_date": "2026-12-05T17:29:06+00:00",
+  "scheduled_utc": "2026-12-05T20:00:00+00:00",
   "target_episode": 1500,
-  "episodes_remaining": 460,
+  "episodes_remaining": 459,
   "target_utc": "2035-09-22T20:00:00+00:00",
-  "updated_at": "2026-12-05T11:02:41.603682+00:00",
+  "updated_at": "2026-12-06T10:44:16.569401+00:00",
   "source_url": "http://feeds.rucast.net/radio-t"
 }
