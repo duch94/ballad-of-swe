@@ -18,6 +18,46 @@
 
 	<itunes:keywords>hitech,russian,radiot,tech,news,радио</itunes:keywords>
 	<itunes:category text="Technology"><itunes:category text="Tech News"/></itunes:category><itunes:category text="Technology"><itunes:category text="Gadgets"/></itunes:category><itunes:owner><itunes:email>podcast@radio-t.com</itunes:email><itunes:name>Umputun, Bobuk, Gray, Ksenks, Alek.sys</itunes:name></itunes:owner><item>
+		<title>Радио-Т 1042</title>
+		<description><![CDATA[00:00:00 Вступление<br>
+00:36:23 <a href="https://openai.com/index/introducing-gpt-6-3-astra/">Радостный выход GPT‑6.3 Astra</a><br>
+01:10:21 <a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">Они что-то знают</a><br>
+01:22:32 <a href="https://blog.vaxry.net/articles/2026-animeTits">Аниме девчули как признак здорового сообщества</a><br>
+01:30:20 <a href="https://jetgirl.art/bring-back-netbooks-please/">Верните нам нетбуки</a><br>
+01:45:04 <a href="https://thenewstack.io/bash-only-agent-harness/">Удаление 90% харнеса только на пользу</a><br>
+02:04:31 <a href="https://radio-t.com/p/2026/12/08/prep-1042/">Темы слушателей</a>
+<p><img src="https://radio-t.com/images/radio-t/rt1042.jpg" alt="" /></p>
+
+
+
+<p><a href="https://cdn.radio-t.com/rt_podcast1042.mp3">аудио</a> • <a href="https://chat.radio-t.com/logs/radio-t-1042.html">лог чата</a>
+<audio src="https://cdn.radio-t.com/rt_podcast1042.mp3" preload="none"></audio></p>]]></description>
+		<link>https://radio-t.com/p/2026/12/12/podcast-1042/</link>
+		<guid>https://radio-t.com/p/2026/12/12//podcast-1042/</guid>
+		<pubDate>Sat, 12 Dec 2026 17:25:41 UTC</pubDate>
+		<itunes:author>Umputun, Bobuk, Ksenks, Alek.sys</itunes:author>
+		<itunes:summary><![CDATA[<p><img src="https://radio-t.com/images/radio-t/rt1042.jpg" alt="" /></p>
+
+<ul>
+<li>Вступление - <em>00:00:00</em>.</li>
+<li><a href="https://openai.com/index/introducing-gpt-6-3-astra/">Радостный выход GPT‑6.3 Astra</a> - <em>00:36:23</em>.</li>
+<li><a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">Они что-то знают</a> - <em>01:10:21</em>.</li>
+<li><a href="https://blog.vaxry.net/articles/2026-animeTits">Аниме девчули как признак здорового сообщества</a> - <em>01:22:32</em>.</li>
+<li><a href="https://jetgirl.art/bring-back-netbooks-please/">Верните нам нетбуки</a> - <em>01:30:20</em>.</li>
+<li><a href="https://thenewstack.io/bash-only-agent-harness/">Удаление 90% харнеса только на пользу</a> - <em>01:45:04</em>.</li>
+<li><a href="https://radio-t.com/p/2026/12/08/prep-1042/">Темы слушателей</a> - <em>02:04:31</em>.</li>
+</ul>
+
+<p><a href="https://cdn.radio-t.com/rt_podcast1042.mp3">аудио</a> • <a href="https://chat.radio-t.com/logs/radio-t-1042.html">лог чата</a>
+<audio src="https://cdn.radio-t.com/rt_podcast1042.mp3" preload="none"></audio></p>]]></itunes:summary>
+		<itunes:image href="https://radio-t.com/images/radio-t/rt1042.jpg"/>
+		<enclosure length="161515058" type="audio/mp3" url="https://cdn.radio-t.com/rt_podcast1042.mp3"/>
+		
+		<itunes:explicit>no</itunes:explicit>
+		<itunes:subtitle>Вступление - 00:00:00. Радостный выход GPT‑6.3 Astra - 00:36:23. Они что-то знают - 01:10:21. Аниме девчули как признак здорового сообщества - 01:22:32. Верните нам нетбуки - 01:30:20. Удаление 90% харнеса только на пользу - 01:45:04. Темы ...</itunes:subtitle>
+		<itunes:keywords>hitech,russian,radiot,tech,news,радио</itunes:keywords>
+	<author>podcast@radio-t.com (Umputun, Bobuk, Gray, Ksenks, Alek.sys)</author></item>
+	<item>
 		<title>Радио-Т 1041</title>
 		<description><![CDATA[00:00:00 Вступление<br>
 00:38:23 <a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">Что-то случилось с криптографией</a><br>
@@ -817,48 +857,6 @@
 		
 		<itunes:explicit>no</itunes:explicit>
 		<itunes:subtitle>Вступление - 00:00:00. Claude Opus 5 - 00:14:15. И меры были приняты - 00:32:09. OpenAI успешно атаковал Hugging Face - 00:58:06. JEP 541: закат macOS/x64 - 01:26:36. Почему это не работает - 01:33:21.</itunes:subtitle>
-		<itunes:keywords>hitech,russian,radiot,tech,news,радио</itunes:keywords>
-	<author>podcast@radio-t.com (Umputun, Bobuk, Gray, Ksenks, Alek.sys)</author></item>
-	<item>
-		<title>Радио-Т 1022</title>
-		<description><![CDATA[00:00:00 Вступление<br>
-00:01:02 <a href="https://blog.jetbrains.com/go/2026/07/16/goland-2026-2-is-now-available/">JetBrains гость про 2026.2 и не только</a><br>
-01:04:03 <a href="https://www.businessinsider.com/openai-codex-micro-shortcuts-agent-work-louder-2026-7?utm_source=chatgpt.com">OpenAI сделали плохую, но дорогую клавиатуру</a><br>
-01:16:51 <a href="https://github.blog/engineering/the-cost-of-saying-yes-has-changed/">Цена согласия сильно увеличилась</a><br>
-01:32:08 <a href="https://www.olafalders.com/2026/07/17/claude-code-anatomy-of-a-misfeature/">Как Claude Code допустили очередную ошибку</a><br>
-01:42:12 <a href="https://avi.press/posts/2026-07-10-after-7-years-in-production-scarf-has-reluctantly-moved-away-from-haskell.html">Конец проектов на Haskell</a><br>
-01:48:44 <a href="https://andrewkelley.me/post/my-thoughts-bun-rust-rewrite.html">Автор zig совсем сорвался с цепи</a><br>
-02:00:20 <a href="https://radio-t.com/p/2026/07/14/prep-1022/">Темы слушателей</a>
-<p><img src="https://radio-t.com/images/radio-t/rt1022.jpg" alt="" /></p>
-
-
-
-<p><a href="https://cdn.radio-t.com/rt_podcast1022.mp3">аудио</a> • <a href="https://chat.radio-t.com/logs/radio-t-1022.html">лог чата</a>
-<audio src="https://cdn.radio-t.com/rt_podcast1022.mp3" preload="none"></audio></p>]]></description>
-		<link>https://radio-t.com/p/2026/07/18/podcast-1022/</link>
-		<guid>https://radio-t.com/p/2026/07/18//podcast-1022/</guid>
-		<pubDate>Sat, 18 Jul 2026 18:27:29 UTC</pubDate>
-		<itunes:author>Umputun, Bobuk, Ksenks, Alek.sys</itunes:author>
-		<itunes:summary><![CDATA[<p><img src="https://radio-t.com/images/radio-t/rt1022.jpg" alt="" /></p>
-
-<ul>
-<li>Вступление - <em>00:00:00</em>.</li>
-<li><a href="https://blog.jetbrains.com/go/2026/07/16/goland-2026-2-is-now-available/">JetBrains гость про 2026.2 и не только</a> - <em>00:01:02</em>.</li>
-<li><a href="https://www.businessinsider.com/openai-codex-micro-shortcuts-agent-work-louder-2026-7?utm_source=chatgpt.com">OpenAI сделали плохую, но дорогую клавиатуру</a> - <em>01:04:03</em>.</li>
-<li><a href="https://github.blog/engineering/the-cost-of-saying-yes-has-changed/">Цена согласия сильно увеличилась</a> - <em>01:16:51</em>.</li>
-<li><a href="https://www.olafalders.com/2026/07/17/claude-code-anatomy-of-a-misfeature/">Как Claude Code допустили очередную ошибку</a> - <em>01:32:08</em>.</li>
-<li><a href="https://avi.press/posts/2026-07-10-after-7-years-in-production-scarf-has-reluctantly-moved-away-from-haskell.html">Конец проектов на Haskell</a> - <em>01:42:12</em>.</li>
-<li><a href="https://andrewkelley.me/post/my-thoughts-bun-rust-rewrite.html">Автор zig совсем сорвался с цепи</a> - <em>01:48:44</em>.</li>
-<li><a href="https://radio-t.com/p/2026/07/14/prep-1022/">Темы слушателей</a> - <em>02:00:20</em>.</li>
-</ul>
-
-<p><a href="https://cdn.radio-t.com/rt_podcast1022.mp3">аудио</a> • <a href="https://chat.radio-t.com/logs/radio-t-1022.html">лог чата</a>
-<audio src="https://cdn.radio-t.com/rt_podcast1022.mp3" preload="none"></audio></p>]]></itunes:summary>
-		<itunes:image href="https://radio-t.com/images/radio-t/rt1022.jpg"/>
-		<enclosure length="170125995" type="audio/mp3" url="https://cdn.radio-t.com/rt_podcast1022.mp3"/>
-		
-		<itunes:explicit>no</itunes:explicit>
-		<itunes:subtitle>Вступление - 00:00:00. JetBrains гость про 2026.2 и не только - 00:01:02. OpenAI сделали плохую, но дорогую клавиатуру - 01:04:03. Цена согласия сильно увеличилась - 01:16:51. Как Claude Code допустили очередную ошибку - 01:32:08. Конец про...</itunes:subtitle>
 		<itunes:keywords>hitech,russian,radiot,tech,news,радио</itunes:keywords>
 	<author>podcast@radio-t.com (Umputun, Bobuk, Gray, Ksenks, Alek.sys)</author></item>
   </channel>
