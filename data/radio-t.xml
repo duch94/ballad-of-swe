@@ -18,6 +18,54 @@
 
 	<itunes:keywords>hitech,russian,radiot,tech,news,радио</itunes:keywords>
 	<itunes:category text="Technology"><itunes:category text="Tech News"/></itunes:category><itunes:category text="Technology"><itunes:category text="Gadgets"/></itunes:category><itunes:owner><itunes:email>podcast@radio-t.com</itunes:email><itunes:name>Umputun, Bobuk, Gray, Ksenks, Alek.sys</itunes:name></itunes:owner><item>
+		<title>Радио-Т 1043</title>
+		<description><![CDATA[00:00:00 Вступление<br>
+00:05:23 <a href="https://jonathannen.com/principles-of-loop-engineering/">О циклах и заводах</a><br>
+00:52:18 <a href="https://openai.com/index/meet-skydive/">Skydive это вау</a><br>
+01:10:04 <a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214">DeepSeek v4.1 Flash</a><br>
+01:21:27 <a href="https://github.com/anthropics/rattle">Anthropic написали свой Rust (Rattle)</a><br>
+01:25:49 <a href="https://go.dev/blog/llm-era">Go пояснили отношение к нейронкам</a><br>
+01:37:14 <a href="https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner">Google придумали как снизить расход токенов в два раза</a><br>
+01:41:04 <a href="https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/">JetBrains наконец что-то сообразили</a><br>
+01:49:55 <a href="https://www.waveshare.com/product/esp32-related.htm">ESP32 как проект на выходные</a><br>
+02:11:50 <a href="https://github.com/the-shop/mitnc">MIT + NO CLAUDE</a><br>
+02:22:53 <a href="https://radio-t.com/p/2026/12/15/prep-1043/">Темы слушателей</a>
+<p><img src="https://radio-t.com/images/radio-t/rt1043.jpg" alt="" /></p>
+
+
+
+<p><a href="https://cdn.radio-t.com/rt_podcast1043.mp3">аудио</a> • <a href="https://chat.radio-t.com/logs/radio-t-1043.html">лог чата</a>
+<audio src="https://cdn.radio-t.com/rt_podcast1043.mp3" preload="none"></audio></p>]]></description>
+		<link>https://radio-t.com/p/2026/12/19/podcast-1043/</link>
+		<guid>https://radio-t.com/p/2026/12/19//podcast-1043/</guid>
+		<pubDate>Sat, 19 Dec 2026 17:17:18 UTC</pubDate>
+		<itunes:author>Umputun, Bobuk, Ksenks, Alek.sys</itunes:author>
+		<itunes:summary><![CDATA[<p><img src="https://radio-t.com/images/radio-t/rt1043.jpg" alt="" /></p>
+
+<ul>
+<li>Вступление - <em>00:00:00</em>.</li>
+<li><a href="https://jonathannen.com/principles-of-loop-engineering/">О циклах и заводах</a> - <em>00:05:23</em>.</li>
+<li><a href="https://openai.com/index/meet-skydive/">Skydive это вау</a> - <em>00:52:18</em>.</li>
+<li><a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214">DeepSeek v4.1 Flash</a> - <em>01:10:04</em>.</li>
+<li><a href="https://github.com/anthropics/rattle">Anthropic написали свой Rust (Rattle)</a> - <em>01:21:27</em>.</li>
+<li><a href="https://go.dev/blog/llm-era">Go пояснили отношение к нейронкам</a> - <em>01:25:49</em>.</li>
+<li><a href="https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner">Google придумали как снизить расход токенов в два раза</a> - <em>01:37:14</em>.</li>
+<li><a href="https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/">JetBrains наконец что-то сообразили</a> - <em>01:41:04</em>.</li>
+<li><a href="https://www.waveshare.com/product/esp32-related.htm">ESP32 как проект на выходные</a> - <em>01:49:55</em>.</li>
+<li><a href="https://github.com/the-shop/mitnc">MIT + NO CLAUDE</a> - <em>02:11:50</em>.</li>
+<li><a href="https://radio-t.com/p/2026/12/15/prep-1043/">Темы слушателей</a> - <em>02:22:53</em>.</li>
+</ul>
+
+<p><a href="https://cdn.radio-t.com/rt_podcast1043.mp3">аудио</a> • <a href="https://chat.radio-t.com/logs/radio-t-1043.html">лог чата</a>
+<audio src="https://cdn.radio-t.com/rt_podcast1043.mp3" preload="none"></audio></p>]]></itunes:summary>
+		<itunes:image href="https://radio-t.com/images/radio-t/rt1043.jpg"/>
+		<enclosure length="158875971" type="audio/mp3" url="https://cdn.radio-t.com/rt_podcast1043.mp3"/>
+		
+		<itunes:explicit>no</itunes:explicit>
+		<itunes:subtitle>Вступление - 00:00:00. О циклах и заводах - 00:05:23. Skydive это вау - 00:52:18. DeepSeek v4.1 Flash - 01:10:04. Anthropic написали свой Rust (Rattle) - 01:21:27. Go пояснили отношение к нейронкам - 01:25:49. Google придумали как снизить р...</itunes:subtitle>
+		<itunes:keywords>hitech,russian,radiot,tech,news,радио</itunes:keywords>
+	<author>podcast@radio-t.com (Umputun, Bobuk, Gray, Ksenks, Alek.sys)</author></item>
+	<item>
 		<title>Радио-Т 1042</title>
 		<description><![CDATA[00:00:00 Вступление<br>
 00:36:23 <a href="https://openai.com/index/introducing-gpt-6-3-astra/">Радостный выход GPT‑6.3 Astra</a><br>
@@ -819,44 +867,6 @@
 		
 		<itunes:explicit>no</itunes:explicit>
 		<itunes:subtitle>Вступление - 00:00:00. GitHub завезли Stacked pull requests - 00:47:36. Человек, в современном цикле разработки, устал - 01:04:44. Superlogical - пока непонятно - 01:22:30. VPN оказывается нужен не только негодяям и преступникам - 01:29:51....</itunes:subtitle>
-		<itunes:keywords>hitech,russian,radiot,tech,news,радио</itunes:keywords>
-	<author>podcast@radio-t.com (Umputun, Bobuk, Gray, Ksenks, Alek.sys)</author></item>
-	<item>
-		<title>Радио-Т 1023</title>
-		<description><![CDATA[00:00:00 Вступление<br>
-00:14:15 <a href="https://www.anthropic.com/news/claude-opus-5">Claude Opus 5</a><br>
-00:32:09 <a href="https://codeberg.org/Codeberg/org/pulls/1253#issuecomment-19820434">И меры были приняты</a><br>
-00:58:06 <a href="https://simonwillison.net/2026/Jul/22/openai-cyberattack/">OpenAI успешно атаковал Hugging Face</a><br>
-01:26:36 <a href="https://openjdk.org/jeps/541">JEP 541: закат macOS/x64</a><br>
-01:33:21 <a href="https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/wsff.md">Почему это не работает</a>
-<p><img src="https://radio-t.com/images/radio-t/rt1023.jpg" alt="" /></p>
-
-
-
-<p><a href="https://cdn.radio-t.com/rt_podcast1023.mp3">аудио</a> • <a href="https://chat.radio-t.com/logs/radio-t-1023.html">лог чата</a>
-<audio src="https://cdn.radio-t.com/rt_podcast1023.mp3" preload="none"></audio></p>]]></description>
-		<link>https://radio-t.com/p/2026/07/25/podcast-1023/</link>
-		<guid>https://radio-t.com/p/2026/07/25//podcast-1023/</guid>
-		<pubDate>Sat, 25 Jul 2026 17:37:39 UTC</pubDate>
-		<itunes:author>Umputun, Bobuk, Ksenks, Alek.sys</itunes:author>
-		<itunes:summary><![CDATA[<p><img src="https://radio-t.com/images/radio-t/rt1023.jpg" alt="" /></p>
-
-<ul>
-<li>Вступление - <em>00:00:00</em>.</li>
-<li><a href="https://www.anthropic.com/news/claude-opus-5">Claude Opus 5</a> - <em>00:14:15</em>.</li>
-<li><a href="https://codeberg.org/Codeberg/org/pulls/1253#issuecomment-19820434">И меры были приняты</a> - <em>00:32:09</em>.</li>
-<li><a href="https://simonwillison.net/2026/Jul/22/openai-cyberattack/">OpenAI успешно атаковал Hugging Face</a> - <em>00:58:06</em>.</li>
-<li><a href="https://openjdk.org/jeps/541">JEP 541: закат macOS/x64</a> - <em>01:26:36</em>.</li>
-<li><a href="https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/wsff.md">Почему это не работает</a> - <em>01:33:21</em>.</li>
-</ul>
-
-<p><a href="https://cdn.radio-t.com/rt_podcast1023.mp3">аудио</a> • <a href="https://chat.radio-t.com/logs/radio-t-1023.html">лог чата</a>
-<audio src="https://cdn.radio-t.com/rt_podcast1023.mp3" preload="none"></audio></p>]]></itunes:summary>
-		<itunes:image href="https://radio-t.com/images/radio-t/rt1023.jpg"/>
-		<enclosure length="127049136" type="audio/mp3" url="https://cdn.radio-t.com/rt_podcast1023.mp3"/>
-		
-		<itunes:explicit>no</itunes:explicit>
-		<itunes:subtitle>Вступление - 00:00:00. Claude Opus 5 - 00:14:15. И меры были приняты - 00:32:09. OpenAI успешно атаковал Hugging Face - 00:58:06. JEP 541: закат macOS/x64 - 01:26:36. Почему это не работает - 01:33:21.</itunes:subtitle>
 		<itunes:keywords>hitech,russian,radiot,tech,news,радио</itunes:keywords>
 	<author>podcast@radio-t.com (Umputun, Bobuk, Gray, Ksenks, Alek.sys)</author></item>
   </channel>
